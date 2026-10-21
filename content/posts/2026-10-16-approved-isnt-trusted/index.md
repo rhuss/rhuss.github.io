@@ -49,8 +49,6 @@ Agent reviews give me exactly that borrowed kind.
 They read the code against the spec, and they're good at it, but they never use the feature the way a person does.
 Without trying it, all I have left is hope, plus whatever trust I've built up so far.
 I made a similar point about knowledge in [Know Your Limits](/know-your-limits/): trust in AI output should rest on something you can check yourself.
-I wrote about the same gap for documents in [AI Wrote It. Nobody Read It.](/ai-wrote-it-nobody-read-it/): AI made writing cheap, not reading.
-For features, AI made building cheap, but the trying still takes a person.
 
 So in my spec-driven setup, the last step before a merge is a guided walkthrough.
 The agents drive almost everything up to that point, and I've written a whole series about [running them unsupervised](/the-flock/).
