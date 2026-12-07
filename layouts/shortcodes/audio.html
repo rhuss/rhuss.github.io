@@ -1,0 +1,13 @@
+{{ $file := .Get "src" }}
+{{ $title := .Get "title" | default "" }}
+{{ $resource := .Page.Resources.GetMatch $file }}
+{{ if $resource }}
+<div class="audio-player" style="margin: 1.5rem 0; padding: 1rem; border-radius: 0.5rem; background: var(--color-neutral-100);">
+  {{ if $title }}<p style="margin: 0 0 0.5rem 0; font-size: 0.9rem; font-weight: 600;">{{ $title }}</p>{{ end }}
+  <audio controls preload="metadata" style="width: 100%;">
+    <source src="{{ $resource.RelPermalink }}" type="audio/mpeg">
+  </audio>
+</div>
+{{ else }}
+<p>Audio file not found: {{ $file }}</p>
+{{ end }}

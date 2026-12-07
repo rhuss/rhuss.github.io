@@ -8,6 +8,22 @@ keywords: ["context compaction", "agent state management", "LLM memory", "contex
 images: ["/images/the-sheep-that-forgot-the-way-home/og.jpg"]
 license: "CC BY 4.0"
 draft: false
+podcast:
+  episodes:
+    - lang: en
+      file: audio/episode-en.mp3
+      script: audio/script-en.md
+      duration: "5:44"
+      hosts: mentor-newcomer
+      structure: walkthrough
+      generated: 2026-07-09
+    - lang: de
+      file: audio/episode-de.mp3
+      script: audio/script-de.md
+      duration: "6:18"
+      hosts: mentor-newcomer
+      structure: walkthrough
+      generated: 2026-07-09
 ---
 
 The [previous post in The Flock series](/the-sheep-that-picked-the-lock/) covered what happens when agents get creative where they shouldn't. This one covers a more fundamental problem: what happens when agents forget what they were doing, and then confidently make something up.
